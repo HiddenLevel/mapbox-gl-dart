@@ -130,6 +130,11 @@ class MapboxMap extends Camera {
   MapboxMap resize([dynamic eventData]) =>
       MapboxMap.fromJsObject(jsObject.resize());
 
+
+  MapboxMap setTerrain(dynamic properties) =>
+  MapboxMap.fromJsObject(jsObject.setTerrain(jsify(properties)));
+  
+
   ///  Returns the map's geographical bounds. When the bearing or pitch is non-zero, the visible region is not
   ///  an axis-aligned rectangle, and the result is the smallest bounds that encompasses the visible region.
   ///  @example
@@ -215,7 +220,7 @@ class MapboxMap extends Camera {
   ///    If `null` or `undefined` is provided, the function removes the current minimum pitch (i.e. sets it to 0).
   ///  @returns {MapboxMap} `this`
   MapboxMap setMinPitch([num? minPitch]) =>
-      MapboxMap.fromJsObject(jsObject.setMinPitch());
+      MapboxMap.fromJsObject(jsObject.setMinPitch(minPitch));
 
   ///  Returns the map's minimum allowable pitch.
   ///
@@ -230,7 +235,7 @@ class MapboxMap extends Camera {
   ///    If `null` or `undefined` is provided, the function removes the current maximum pitch (sets it to 60).
   ///  @returns {MapboxMap} `this`
   MapboxMap setMaxPitch([num? maxPitch]) =>
-      MapboxMap.fromJsObject(jsObject.setMaxPitch());
+      MapboxMap.fromJsObject(jsObject.setMaxPitch(maxPitch));
 
   ///  Returns the map's maximum allowable pitch.
   ///

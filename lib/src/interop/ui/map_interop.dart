@@ -449,6 +449,8 @@ class MapboxMapJsImpl extends CameraJsImpl {
   ///  @see [Change a map's style](https://www.mapbox.com/mapbox-gl-js/example/setstyle/)
   external MapboxMapJsImpl setStyle(dynamic style, [dynamic options]);
 
+
+  external MapboxMapJsImpl setTerrain(dynamic properties);
   ///  Returns the map's Mapbox style object, which can be used to recreate the map's style.
   ///
   ///  @returns {Object} The map's style object.
